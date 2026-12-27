@@ -1,0 +1,82 @@
+.college-hero {
+  min-height: clamp(350px, 32vw, 480px);
+  display: grid;
+  align-items: center;
+  position: relative;
+  padding-block: clamp(48px, 6vw, 88px);
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(4, 12, 22, .6), rgba(0, 0, 0, .52) 45%, rgba(4, 12, 22, .75)),
+    url("../Images/College/bible-study-1920.webp") center 45% / cover no-repeat #182331;
+}
+.college-hero-inner { position: relative; }
+.college-admission {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #dceaf5;
+  font-size: 13px;
+  font-weight: 700;
+}
+.college-hero .college-location { color: #b5e3ff; font-size: 12px; }
+.college-hero h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(34px, 4.8vw, 68px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -.045em;
+  text-transform: none;
+}
+.college-hero h1 span { color: #82cfff; }
+.college-motto {
+  margin: 20px auto 0;
+  font-size: clamp(16px, 1.5vw, 22px);
+  color: #fff;
+}
+.college-motto span { display: block; color: #dceaf5; font-size: .75em; margin-top: 4px; }
+.college-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
+.college-actions .button { font-size: 14px; }
+.college-outline { color: #fff; border: 1px solid rgba(255, 255, 255, .65); background: rgba(255, 255, 255, .08); }
+.college-outline:hover { background: rgba(255, 255, 255, .18); }
+.college-study, .college-contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: clamp(28px, 5vw, 76px);
+  max-width: 1080px;
+  margin-inline: auto;
+}
+.college-study h3, .college-contact h3 {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-size: clamp(20px, 2vw, 26px);
+  line-height: 1.25;
+}
+.college-about p, .college-contact p, .college-contact address { color: var(--muted); }
+.college-facts { margin: 0; }
+.college-facts > div {
+  display: grid;
+  grid-template-columns: minmax(100px, .8fr) 1.2fr;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+}
+.college-facts dt { color: var(--muted); }
+.college-facts dd { margin: 0; font-weight: 700; }
+.college-facts a, .college-phones a { color: var(--blue-deep); }
+.college-facts a:hover, .college-phones a:hover { text-decoration: underline; }
+.college-phones { list-style: none; padding: 0; margin: 16px 0 28px; display: grid; gap: 8px; }
+.college-phones a { font-weight: 700; font-size: 18px; }
+.college-contact address { font-style: normal; }
+@media (max-width: 760px) {
+  .college-study, .college-contact-grid { grid-template-columns: 1fr; }
+  .college-hero {
+    min-height: 340px;
+    background-image: linear-gradient(180deg, rgba(4, 12, 22, .6), rgba(0, 0, 0, .52) 45%, rgba(4, 12, 22, .75)),
+      url("../Images/College/bible-study-960.webp");
+  }
+}
+@media (max-width: 420px) {
+  .college-actions { flex-direction: column; align-items: center; }
+  .college-actions .button { width: min(100%, 250px); }
+}

@@ -1,0 +1,16 @@
+/* Shared page container, based on the reference site's 1280px desktop limit. */
+:root {
+  --page-max: 1280px;
+  --page-gutter: 24px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--page-max);
+  margin-inline: auto;
+  padding-inline: var(--page-gutter);
+}
+
+@media (max-width: 639px) {
+  :root { --page-gutter: 16px; }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f0f4fc">
+  <title>Church Gallery | CTFEC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/hero.css">
+  <link rel="stylesheet" href="../css/gallery.css?v=4">
+  <link rel="stylesheet" href="../css/layout.css?v=1">
+  <link rel="stylesheet" href="../css/header.css?v=8">
+</head>
+<body data-page="gallery">
+  <header class="site-header" id="top"></header>
+  <main>
+    <section class="gallery-intro section-tint" aria-labelledby="gallery-title">
+      <div class="wrap section-heading"><p class="eyebrow">Church life</p><h1 id="gallery-title">Church Gallery</h1><p class="section-intro">Photos from our church services.</p></div>
+    </section>
+    <section class="gallery-section wrap" aria-label="Service photos">
+      <div class="gallery-toolbar"><div class="gallery-filters" role="group" aria-label="Filter photos"></div><p class="gallery-count" aria-live="polite"></p></div>
+      <div class="gallery-grid"></div>
+      <div class="gallery-more"><button class="button button-primary" type="button" id="load-more">Load more photos</button></div>
+    </section>
+  </main>
+  <dialog class="gallery-viewer" aria-label="Photo viewer">
+    <div class="viewer-content">
+      <div class="viewer-top"><p class="viewer-caption"></p><button type="button" class="viewer-close">Close</button></div>
+      <img class="viewer-image" alt="">
+      <div class="viewer-controls"><button type="button" class="viewer-prev">Previous</button><span class="viewer-count" aria-live="polite"></span><button type="button" class="viewer-next">Next</button></div>
+    </div>
+  </dialog>
+  <footer class="site-footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><a class="brand" href="../index.html#home"><span class="brand-mark"><img src="../assets/church-logo.png" alt=""></span><span>CTFEC</span></a><p>A church commissioned by God, founded on the Gospel of Jesus Christ.</p></div><div class="footer-column"><h3>Quick links</h3><a href="../index.html#home">Home</a><a href="../index.html#about">About</a><a href="../index.html#service">Service</a><a href="../index.html#media">Media</a><a href="../index.html#contact">Contact</a></div><div class="footer-column footer-contact"><h3>Contact</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=7%20Alhaji%20Morayo%20Musediku%20Street%2C%20Ikorodu%2C%20104101%2C%20Lagos" target="_blank" rel="noreferrer">7 Alhaji Morayo Musediku Street,<br>Ikorodu, 104101, Lagos</a><a href="mailto:Christthetruth2010@gmail.com">Christthetruth2010@gmail.com</a></div><div class="footer-column"><h3>Follow along</h3><a href="https://www.facebook.com/">Facebook</a><a href="https://www.instagram.com/">Instagram</a><a href="https://www.youtube.com/">YouTube</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> CTFEC. All rights reserved.</span><a href="#top">Back to top</a></div></div></footer>
+  <script src="../Jscript/site.js?v=11"></script>
+  <script src="../Jscript/gallery-data.js"></script>
+  <script src="../Jscript/gallery.js?v=3"></script>
+</body>
+</html>

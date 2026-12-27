@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f0f4fc">
+  <title>42 Days Fasting and Prayer | CTFEC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/layout.css?v=1">
+  <link rel="stylesheet" href="../css/header.css?v=8">
+  <link rel="stylesheet" href="../css/event.css?v=4">
+</head>
+<body data-page="event">
+  <header class="site-header" id="top"></header>
+  <main>
+    <section class="event-intro section-tint">
+      <div class="wrap">
+        <p class="eyebrow" id="event-label">Prayer event · 2026 / 2027</p>
+        <h1 id="event-title">42 Days Fasting and Prayer Revival</h1>
+        <p id="event-dates">28 December 2026 – 7 February 2027</p>
+      </div>
+    </section>
+    <div class="wrap event-layout">
+      <aside class="event-sidebar">
+        <div class="event-panel">
+          <div class="language-control" role="group" aria-label="Language">
+            <button type="button" data-lang="en" aria-pressed="true">English</button>
+            <button type="button" data-lang="yo" aria-pressed="false">Yorùbá</button>
+          </div>
+          <div class="event-status" aria-live="polite">
+            <span class="status-dot"></span><span id="status-label"></span>
+          </div>
+          <p class="countdown" id="countdown" role="timer"></p>
+          <label for="day-select" id="day-label">Prayer day</label>
+          <select id="day-select"></select>
+          <button class="today-button" id="today-button" type="button">Go to today</button>
+        </div>
+      </aside>
+      <article class="prayer-content" aria-labelledby="day-title">
+        <div class="day-heading">
+          <p class="eyebrow" id="day-number"></p>
+          <h2 id="day-title"></h2>
+          <p id="day-date"></p>
+        </div>
+        <div id="prayer-sections"></div>
+        <div class="day-navigation">
+          <button type="button" id="previous-day">Previous day</button>
+          <button type="button" id="next-day">Next day</button>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap"><div class="footer-bottom"><span>© <span id="year"></span> CTFEC. All rights reserved.</span><a href="../index.html#home">Back to home</a></div></div></footer>
+  <script src="../Jscript/site.js?v=11"></script>
+  <script src="../Jscript/prayer-data.js"></script>
+  <script src="../Jscript/event-calendar.js"></script>
+  <script src="../Jscript/event.js?v=2"></script>
+</body>
+</html>
