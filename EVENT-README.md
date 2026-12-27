@@ -57,5 +57,5 @@ css/                 Stylesheets
 Jscript/             JavaScript and programme/gallery data
 pages/               Event, gallery and contact confirmation pages
 Images/              Church photos and optimized copies
-assets/              Logo, banners and other site assets
+assets/              Church logo
 ```
